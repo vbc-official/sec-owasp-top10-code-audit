@@ -1,0 +1,17 @@
+{
+  "name": "sec-owasp-top10-code-audit",
+  "displayName": "Practical OWASP Top 10 Application Security Code Audit (Kiểm toán bảo mật mã nguồn thực chiến theo OWASP Top 10)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-owasp-top10-code-audit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Practical OWASP Top 10 Application Security Code Audit | Kiểm toán bảo mật mã nguồn thực chiến theo OWASP Top 10 - Rà soát mã nguồn có hệ thống theo OWASP Top 10 (2021) nhằm phát hiện",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-owasp-top10-code-audit (Kiểm toán bảo mật mã nguồn thực chiến theo OWASP Top 10) to my current task",
+    "Validate inputs and checklist for sec-owasp-top10-code-audit"
+  ]
+}
